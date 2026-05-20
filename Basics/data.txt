@@ -1,0 +1,178 @@
+==============================
+        MINI STUDENT SYSTEM
+==============================
+
+PROJECT MAQSADI:
+Console application yaratish.
+Project ichida quyidagilar ishlatilishi kerak:
+
+- Variables
+- Input / Output
+- If / Else If / Else
+- Switch
+- While
+- Do While
+- Operators
+- Math
+- Strings
+- Bool
+
+==============================
+1-QISM — LOGIN SYSTEM
+==============================
+
+Program boshlanganda userdan:
+
+Username:
+Password:
+
+so‘ralsin.
+
+To‘g‘ri login:
+
+Username: admin
+Password: 1234
+
+Agar noto‘g‘ri bo‘lsa:
+
+Wrong login
+
+chiqsin va qayta so‘rasin.
+
+To‘g‘ri bo‘lsa:
+
+Welcome Admin
+
+chiqsin.
+
+TALAB:
+- do while ishlatish
+- string ishlatish
+- bool ishlatish mumkin
+
+==============================
+2-QISM — MENU
+==============================
+
+Login muvaffaqiyatli bo‘lgach menu chiqsin:
+
+1. Add student
+2. Show average
+3. Check pass or fail
+4. Even or odd
+5. Exit
+
+User tanlov kiritsin.
+
+TALAB:
+- switch ishlatish
+- menu Exit bosilguncha qayta chiqishi kerak
+- while yoki do while ishlatish
+
+==============================
+3-QISM — ADD STUDENT
+==============================
+
+Userdan quyidagilarni oling:
+
+- Student name
+- Student age
+- Student score
+
+Keyin quyidagini chiqaring:
+
+Student added successfully
+
+Qo‘shimcha:
+Student ma’lumotlarini chiroyli formatda ham chiqarishingiz mumkin.
+
+==============================
+4-QISM — SHOW AVERAGE
+==============================
+
+Userdan 3 ta fan bali oling.
+
+Masalan:
+
+Math:
+English:
+Physics:
+
+Average score hisoblang.
+
+Natija:
+
+Average: 78
+
+TALAB:
+- arithmetic operators ishlatish
+- int yoki double ishlatish
+
+==============================
+5-QISM — PASS OR FAIL
+==============================
+
+User score kiritsin.
+
+Natija:
+
+70+      => PASS
+50-69    => GOOD
+0-49     => FAIL
+
+TALAB:
+- if else if ishlatish
+
+==============================
+6-QISM — EVEN OR ODD
+==============================
+
+User son kiritsin.
+
+Son:
+10
+
+Natija:
+
+Even number
+
+yoki
+
+Odd number
+
+TALAB:
+- % operator ishlatish
+
+==============================
+7-QISM — EXIT
+==============================
+
+Agar user 5 ni bossa:
+
+Program finished
+
+chiqsin va dastur tugasin.
+
+==============================
+QO‘SHIMCHA CHALLENGE
+==============================
+
+Agar kuchingiz yetsa quyidagilarni ham qo‘shing:
+
+[ ] Login attempt limit
+[ ] Wrong menu number validation
+[ ] Student counter
+[ ] Console design
+[ ] Clear screen
+[ ] Random secret number game
+[ ] Save last entered student
+
+==============================
+LEVEL
+==============================
+
+Bu task:
+- Beginner → Intermediate daraja
+- C# fundamentals mustahkamlash uchun
+- Real console project thinking uchun
+juda foydali.
